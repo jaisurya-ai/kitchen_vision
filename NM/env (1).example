@@ -1,0 +1,10 @@
+# Copy to .env and fill values
+# Choose provider: mock | openai | azure
+KV_PROVIDER=mock
+
+# OpenAI
+OPENAI_API_KEY=openai
+
+# Azure
+AZURE_API_KEY=azure
+AZURE_ENDPOINT=azure
